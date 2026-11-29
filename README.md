@@ -1,4 +1,8 @@
-<img width="2000" height="500" alt="BANNER_TRABAJO" src="https://github.com/miguel-cordova7/miguel-cordova7/blob/main/assets/BANNER_1.png?raw=true" />
+<div align="center">
+  <picture>
+    <img src="https://github.com/miguel-cordova7/miguel-cordova7/blob/main/assets/GitHub_Banner_os.gif?raw=true" alt="Backend & Web Developer Banner" width="100%">
+  </picture>
+</div>
 
 <p align="center">
   <a href="https://github.com/miguel-cordova7">
