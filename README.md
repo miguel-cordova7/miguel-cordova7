@@ -37,7 +37,7 @@ Actualmente buscando Oportunidades de Prácticas Profesionales</i></b>
 
 ## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> Enfoque actual
 
-<picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture>
+<picture> <img align="right" src="https://github.com/miguel-cordova7/miguel-cordova7/blob/main/assets/eliot.gif?raw=true" width = 300px></picture>
 
 <br> 
 
