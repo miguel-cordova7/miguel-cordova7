@@ -4,6 +4,13 @@
   </picture>
 </div>
 
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=miguel-cordova7&style=plastic" alt="Profile views" valign="middle" />
+  <a href="https://james-portfolio-two-weld.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/PORTFOLIO-007BFF?style=plastic&logo=vercel" alt="PORTAFOLIO" valign="middle" />
+  </a>
+</p>
+
 <p align="center">
   <a href="https://github.com/miguel-cordova7">
   <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=%23007BFF&size=25&center=true&vCenter=true&width=600&height=100&lines=Ingeniero+de+Software+@miguel-cordova7">
@@ -54,8 +61,9 @@ Actualmente buscando Oportunidades de Prácticas Profesionales</i></b>
 
 **Lenguajes:**
 <p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img alt="Python" src="https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54" />
   <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white">
   <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
@@ -70,6 +78,8 @@ Actualmente buscando Oportunidades de Prácticas Profesionales</i></b>
   <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img alt="Scikit-Learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+  <img alt="Tensorflow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white">
+  <img alt="Keras" src="https://img.shields.io/badge/Keras-FF0000?style=for-the-badge&logo=keras&logoColor=white">
 </p>
 
 **Gestión de Bases de Datos**
@@ -109,10 +119,6 @@ Actualmente buscando Oportunidades de Prácticas Profesionales</i></b>
 <p align="center">
   <a href="https://stackoverflow.com/users/32384783">
     <picture><img src = "https://github.com/miguel-cordova7/miguel-cordova7/blob/main/assets/stackoverflow.gif?raw=true" width = 50px></picture>
-  </a>
-  &nbsp;
-  <a href="https://github.com/miguel-cordova7">
-    <picture><img src = "https://github.com/sourabmaity/sourabmaity/blob/main/assets/logo/iconfinder__github_1156638.png?raw=true" width = 50px></picture>
   </a>
   &nbsp;
   <a href="https://discord.com/users/666319942148161546" target="_blank">
