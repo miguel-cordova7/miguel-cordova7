@@ -113,7 +113,7 @@ Actualmente buscando Oportunidades de Prácticas Profesionales</i></b>
 <br>
 
 <div align="center">
-  <img src="./racha.svg" alt="GitHub Streak" />
+  <img src="./assets/stats.svg" alt="GitHub Stats" />
 </div>
 
 <br>
@@ -143,7 +143,7 @@ Actualmente buscando Oportunidades de Prácticas Profesionales</i></b>
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/miguel-cordova7/miguel-cordova7/output/github-contribution-grid-snake-dark.svg" alt="Actividad de miguel-cordova7" />
+  <img src="https://raw.githubusercontent.com/miguel-cordova7/miguel-cordova7/output/github-contribution-grid-snake-dark.svg" alt="snake" />
 </p>
 
 <br>
