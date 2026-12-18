@@ -5,9 +5,9 @@
 </div>
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=miguel-cordova7&style=plastic" alt="Profile views" valign="middle" />
+  <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fmiguel-cordova7&label=PROFILE%20VIEWS&labelColor=%23000000&countColor=%230055FF&style=flat" alt="Profile views" valign="middle" />
   <a href="https://james-portfolio-two-weld.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO-007BFF?style=plastic&logo=vercel" alt="PORTAFOLIO" valign="middle" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-000000?style=flat&logo=gnubash&logoColor=00E5FF" alt="PORTFOLIO" valign="middle" />
   </a>
 </p>
 
@@ -67,10 +67,18 @@ Actualmente buscando Oportunidades de Prácticas Profesionales</i></b>
   <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
+**Backend & APIs:**
+<p>
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img alt="Express.js" src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+</p>
+
 **Frontend:**
 <p>
   <img alt="React" src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
   <img alt="Next.js" src="https://img.shields.io/badge/Next-%23000.svg?style=for-the-badge&logo=next.js&logoColor=white" />
+  <img alt="Astro" src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" />
 </p>
 
 **Ciencia de Datos e IA:**
@@ -89,16 +97,14 @@ Actualmente buscando Oportunidades de Prácticas Profesionales</i></b>
   <img alt="Oracle" src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
 </p>
 
-**Metodologías:**
-<p>
-  <img alt="Scrum" src="https://img.shields.io/badge/SCRUM-Methodology-blue?style=for-the-badge&logo=scrum&logoColor=white" />
-</p>
-
-**Control de Versiones**
+**Control de Versiones y Metodologías:**
 <p>
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img alt="Scrum" src="https://img.shields.io/badge/SCRUM-Methodology-blue?style=for-the-badge&logo=scrum&logoColor=white" />
 </p>
+
 
 <br>
 
