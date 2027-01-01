@@ -1,27 +1,26 @@
-<svg width="600" height="315" viewBox="0 0 600 315" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="640" height="320" viewBox="0 0 640 320" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <defs>
-    <!-- Gradientes base -->
-    <linearGradient id="spineGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.9"/>
-      <stop offset="50%" stop-color="#0055FF" stop-opacity="0.8"/>
+    <linearGradient id="spineGrad" gradientUnits="userSpaceOnUse" x1="18" y1="74" x2="18" y2="222">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#0055FF" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.95"/>
     </linearGradient>
 
-    <linearGradient id="textMetal" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="textMetal" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="68%" stop-color="#E2E8F0"/>
+      <stop offset="65%" stop-color="#E2E8F0"/>
       <stop offset="100%" stop-color="#7DD3FC"/>
     </linearGradient>
 
-    <linearGradient id="streamBaseGrad" gradientUnits="userSpaceOnUse" x1="305" y1="0" x2="598" y2="0">
+    <linearGradient id="streamBaseGrad" gradientUnits="userSpaceOnUse" x1="345" y1="0" x2="638" y2="0">
       <stop offset="0%" stop-color="#0055FF" stop-opacity="0"/>
       <stop offset="18%" stop-color="#0055FF" stop-opacity="0.34"/>
-      <stop offset="58%" stop-color="#00E5FF" stop-opacity="0.44"/>
-      <stop offset="92%" stop-color="#0055FF" stop-opacity="0.3"/>
-      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.06"/>
+      <stop offset="58%" stop-color="#00E5FF" stop-opacity="0.46"/>
+      <stop offset="92%" stop-color="#0055FF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.08"/>
     </linearGradient>
 
-    <linearGradient id="streamPulseGrad" gradientUnits="userSpaceOnUse" x1="305" y1="0" x2="598" y2="0">
+    <linearGradient id="streamPulseGrad" gradientUnits="userSpaceOnUse" x1="345" y1="0" x2="638" y2="0">
       <stop offset="0%" stop-color="#0055FF" stop-opacity="0"/>
       <stop offset="14%" stop-color="#0055FF" stop-opacity="0.95"/>
       <stop offset="62%" stop-color="#00E5FF" stop-opacity="1"/>
@@ -29,7 +28,7 @@
       <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="feederGrad" gradientUnits="userSpaceOnUse" x1="340" y1="0" x2="598" y2="0">
+    <linearGradient id="feederGrad" gradientUnits="userSpaceOnUse" x1="380" y1="0" x2="638" y2="0">
       <stop offset="0%" stop-color="#0055FF" stop-opacity="0"/>
       <stop offset="30%" stop-color="#0055FF" stop-opacity="0.22"/>
       <stop offset="78%" stop-color="#00E5FF" stop-opacity="0.2"/>
@@ -39,8 +38,8 @@
     <linearGradient id="footerLine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0055FF" stop-opacity="0"/>
       <stop offset="16%" stop-color="#0055FF" stop-opacity="0.38"/>
-      <stop offset="75%" stop-color="#00E5FF" stop-opacity="0.38"/>
-      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.05"/>
+      <stop offset="75%" stop-color="#00E5FF" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.08"/>
     </linearGradient>
 
     <!-- Glows radiales -->
@@ -82,14 +81,14 @@
     <path id="flareSm" d="M0 -4.2 L0.75 -0.75 L4.2 0 L0.75 0.75 L0 4.2 L-0.75 0.75 L-4.2 0 L-0.75 -0.75 Z"/>
 
     <!-- Rutas de flujo hacia la derecha -->
-    <path id="stream1" d="M304 96 C354 94, 380 56, 424 68 C472 81, 514 96, 598 90"/>
-    <path id="stream2" d="M320 162 C370 160, 400 140, 446 146 C492 152, 536 156, 598 156"/>
-    <path id="stream3" d="M308 228 C360 232, 388 248, 434 224 C484 198, 532 222, 598 218"/>
+    <path id="stream1" d="M344 96 C394 94, 420 56, 464 68 C512 81, 554 96, 638 90"/>
+    <path id="stream2" d="M354 162 C406 160, 440 140, 486 146 C532 152, 576 156, 638 156"/>
+    <path id="stream3" d="M348 228 C400 232, 428 248, 474 224 C524 198, 572 222, 638 218"/>
 
-    <path id="feederTop" d="M342 36 C402 18, 466 44, 532 48 C564 50, 582 62, 598 70"/>
-    <path id="feederBot" d="M336 276 C400 288, 474 268, 538 256 C568 250, 586 242, 598 238"/>
+    <path id="feederTop" d="M382 36 C442 18, 506 44, 572 48 C604 50, 622 62, 638 70"/>
+    <path id="feederBot" d="M376 276 C440 288, 514 268, 578 256 C608 250, 626 242, 638 238"/>
 
-    <path id="spinePath" d="M24 76 L24 214"/>
+    <path id="spinePath" d="M18 74 L18 222"/>
 
     <style>
       .mono {
@@ -130,66 +129,66 @@
 
   <!-- Nebulosas -->
   <g>
-    <ellipse cx="456" cy="140" rx="140" ry="126" fill="url(#nebulaCobalt)" class="nebBreath"/>
-    <ellipse cx="496" cy="216" rx="98" ry="74" fill="url(#nebulaCobalt)" class="nebBreath2"/>
-    <ellipse cx="446" cy="146" rx="74" ry="62" fill="url(#nebulaCyan)" class="nebBreath2"/>
-    <ellipse cx="430" cy="68" rx="52" ry="44" fill="url(#nebulaCyan)" class="nebBreath"/>
+    <ellipse cx="496" cy="140" rx="140" ry="126" fill="url(#nebulaCobalt)" class="nebBreath"/>
+    <ellipse cx="536" cy="216" rx="98" ry="74" fill="url(#nebulaCobalt)" class="nebBreath2"/>
+    <ellipse cx="486" cy="146" rx="74" ry="62" fill="url(#nebulaCyan)" class="nebBreath2"/>
+    <ellipse cx="470" cy="68" rx="52" ry="44" fill="url(#nebulaCyan)" class="nebBreath"/>
   </g>
 
   <!-- Polvo estelar -->
   <g>
-    <circle cx="334" cy="62" r="0.9" fill="#E2E8F0" class="dustSlow"/>
-    <circle cx="364" cy="26" r="1.1" fill="#00E5FF" class="dustMid"/>
-    <circle cx="428" cy="24" r="0.8" fill="#FFFFFF" class="dustFast"/>
-    <circle cx="468" cy="64" r="0.9" fill="#CBD5E1" class="dustSlow"/>
-    <circle cx="516" cy="30" r="1.1" fill="#FFFFFF" class="dustMid"/>
-    <circle cx="572" cy="40" r="0.9" fill="#00E5FF" class="dustFast"/>
-    <circle cx="348" cy="152" r="0.8" fill="#CBD5E1" class="dustFast"/>
-    <circle cx="404" cy="166" r="1.0" fill="#00E5FF" class="dustSlow"/>
-    <circle cx="478" cy="184" r="0.8" fill="#FFFFFF" class="dustMid"/>
-    <circle cx="540" cy="108" r="1.0" fill="#00E5FF" class="dustSlow"/>
-    <circle cx="580" cy="130" r="0.8" fill="#E2E8F0" class="dustFast"/>
-    <circle cx="372" cy="236" r="0.9" fill="#FFFFFF" class="dustMid"/>
-    <circle cx="452" cy="282" r="1.0" fill="#00E5FF" class="dustSlow"/>
-    <circle cx="514" cy="286" r="0.8" fill="#CBD5E1" class="dustFast"/>
-    <circle cx="570" cy="272" r="1.0" fill="#FFFFFF" class="dustMid"/>
-    <circle cx="546" cy="192" r="0.9" fill="#00E5FF" class="dustFast"/>
-    <circle cx="416" cy="102" r="0.8" fill="#FFFFFF" class="dustSlow"/>
-    <circle cx="498" cy="128" r="0.8" fill="#E2E8F0" class="dustFast"/>
-    <circle cx="222" cy="278" r="0.8" fill="#00E5FF" class="dustSlow" opacity="0.4"/>
-    <circle cx="268" cy="264" r="0.9" fill="#CBD5E1" class="dustMid" opacity="0.4"/>
-    <circle cx="308" cy="292" r="0.8" fill="#0055FF" class="dustFast" opacity="0.5"/>
+    <circle cx="374" cy="62" r="0.9" fill="#E2E8F0" class="dustSlow"/>
+    <circle cx="404" cy="26" r="1.1" fill="#00E5FF" class="dustMid"/>
+    <circle cx="468" cy="24" r="0.8" fill="#FFFFFF" class="dustFast"/>
+    <circle cx="508" cy="64" r="0.9" fill="#CBD5E1" class="dustSlow"/>
+    <circle cx="556" cy="30" r="1.1" fill="#FFFFFF" class="dustMid"/>
+    <circle cx="612" cy="40" r="0.9" fill="#00E5FF" class="dustFast"/>
+    <circle cx="388" cy="152" r="0.8" fill="#CBD5E1" class="dustFast"/>
+    <circle cx="444" cy="166" r="1.0" fill="#00E5FF" class="dustSlow"/>
+    <circle cx="518" cy="184" r="0.8" fill="#FFFFFF" class="dustMid"/>
+    <circle cx="580" cy="108" r="1.0" fill="#00E5FF" class="dustSlow"/>
+    <circle cx="620" cy="130" r="0.8" fill="#E2E8F0" class="dustFast"/>
+    <circle cx="412" cy="236" r="0.9" fill="#FFFFFF" class="dustMid"/>
+    <circle cx="492" cy="282" r="1.0" fill="#00E5FF" class="dustSlow"/>
+    <circle cx="554" cy="286" r="0.8" fill="#CBD5E1" class="dustFast"/>
+    <circle cx="610" cy="272" r="1.0" fill="#FFFFFF" class="dustMid"/>
+    <circle cx="586" cy="192" r="0.9" fill="#00E5FF" class="dustFast"/>
+    <circle cx="456" cy="102" r="0.8" fill="#FFFFFF" class="dustSlow"/>
+    <circle cx="538" cy="128" r="0.8" fill="#E2E8F0" class="dustFast"/>
+    <circle cx="262" cy="282" r="0.8" fill="#00E5FF" class="dustSlow" opacity="0.4"/>
+    <circle cx="308" cy="268" r="0.9" fill="#CBD5E1" class="dustMid" opacity="0.4"/>
+    <circle cx="348" cy="296" r="0.8" fill="#0055FF" class="dustFast" opacity="0.5"/>
   </g>
 
   <!-- Enlaces de la constelación -->
   <g stroke-linecap="round" fill="none">
-    <line x1="352" y1="46" x2="404" y2="30" stroke="#94A3B8" stroke-opacity="0.22" stroke-width="0.9"/>
-    <line x1="404" y1="30" x2="424" y2="68" stroke="#00E5FF" stroke-opacity="0.25" stroke-width="1"/>
-    <line x1="352" y1="46" x2="378" y2="118" stroke="#0055FF" stroke-opacity="0.24" stroke-width="0.9"/>
-    <line x1="424" y1="68" x2="490" y2="44" stroke="#CBD5E1" stroke-opacity="0.24" stroke-width="0.9"/>
-    <line x1="490" y1="44" x2="550" y2="56" stroke="#00E5FF" stroke-opacity="0.2" stroke-width="0.8"/>
-    <line x1="490" y1="44" x2="484" y2="108" stroke="#0055FF" stroke-opacity="0.26" stroke-width="0.9"/>
-    <line x1="424" y1="68" x2="484" y2="108" stroke="#00E5FF" stroke-opacity="0.28" stroke-width="1"/>
-    <line x1="424" y1="68" x2="378" y2="118" stroke="#00E5FF" stroke-opacity="0.26" stroke-width="0.95"/>
-    <line x1="378" y1="118" x2="446" y2="146" stroke="#00E5FF" stroke-opacity="0.34" stroke-width="1.05"/>
-    <line x1="484" y1="108" x2="446" y2="146" stroke="#00E5FF" stroke-opacity="0.3" stroke-width="1"/>
-    <line x1="484" y1="108" x2="556" y2="122" stroke="#94A3B8" stroke-opacity="0.2" stroke-width="0.85"/>
-    <line x1="550" y1="56" x2="556" y2="122" stroke="#0055FF" stroke-opacity="0.2" stroke-width="0.8" stroke-dasharray="2 4"/>
-    <line x1="446" y1="146" x2="518" y2="154" stroke="#00E5FF" stroke-opacity="0.34" stroke-width="1"/>
-    <line x1="518" y1="154" x2="556" y2="122" stroke="#00E5FF" stroke-opacity="0.22" stroke-width="0.85"/>
-    <line x1="446" y1="146" x2="392" y2="192" stroke="#0055FF" stroke-opacity="0.28" stroke-width="0.9"/>
-    <line x1="392" y1="192" x2="434" y2="224" stroke="#00E5FF" stroke-opacity="0.3" stroke-width="0.95"/>
-    <line x1="446" y1="146" x2="434" y2="224" stroke="#0055FF" stroke-opacity="0.22" stroke-width="0.9" stroke-dasharray="2.5 4"/>
-    <line x1="392" y1="192" x2="356" y2="266" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="0.8"/>
-    <line x1="356" y1="266" x2="412" y2="276" stroke="#0055FF" stroke-opacity="0.22" stroke-width="0.85"/>
-    <line x1="412" y1="276" x2="434" y2="224" stroke="#00E5FF" stroke-opacity="0.26" stroke-width="0.9"/>
-    <line x1="434" y1="224" x2="488" y2="262" stroke="#00E5FF" stroke-opacity="0.24" stroke-width="0.9"/>
-    <line x1="488" y1="262" x2="528" y2="218" stroke="#0055FF" stroke-opacity="0.28" stroke-width="0.95"/>
-    <line x1="518" y1="154" x2="528" y2="218" stroke="#00E5FF" stroke-opacity="0.24" stroke-width="0.9" stroke-dasharray="2 4"/>
-    <line x1="528" y1="218" x2="576" y2="184" stroke="#00E5FF" stroke-opacity="0.22" stroke-width="0.85"/>
-    <line x1="518" y1="154" x2="576" y2="184" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="0.8"/>
-    <line x1="488" y1="262" x2="562" y2="250" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="0.8"/>
-    <line x1="528" y1="218" x2="562" y2="250" stroke="#0055FF" stroke-opacity="0.2" stroke-width="0.8"/>
+    <line x1="392" y1="46" x2="444" y2="30" stroke="#94A3B8" stroke-opacity="0.22" stroke-width="0.9"/>
+    <line x1="444" y1="30" x2="464" y2="68" stroke="#00E5FF" stroke-opacity="0.25" stroke-width="1"/>
+    <line x1="392" y1="46" x2="418" y2="118" stroke="#0055FF" stroke-opacity="0.24" stroke-width="0.9"/>
+    <line x1="464" y1="68" x2="530" y2="44" stroke="#CBD5E1" stroke-opacity="0.24" stroke-width="0.9"/>
+    <line x1="530" y1="44" x2="590" y2="56" stroke="#00E5FF" stroke-opacity="0.2" stroke-width="0.8"/>
+    <line x1="530" y1="44" x2="524" y2="108" stroke="#0055FF" stroke-opacity="0.26" stroke-width="0.9"/>
+    <line x1="464" y1="68" x2="524" y2="108" stroke="#00E5FF" stroke-opacity="0.28" stroke-width="1"/>
+    <line x1="464" y1="68" x2="418" y2="118" stroke="#00E5FF" stroke-opacity="0.26" stroke-width="0.95"/>
+    <line x1="418" y1="118" x2="486" y2="146" stroke="#00E5FF" stroke-opacity="0.34" stroke-width="1.05"/>
+    <line x1="524" y1="108" x2="486" y2="146" stroke="#00E5FF" stroke-opacity="0.3" stroke-width="1"/>
+    <line x1="524" y1="108" x2="596" y2="122" stroke="#94A3B8" stroke-opacity="0.2" stroke-width="0.85"/>
+    <line x1="590" y1="56" x2="596" y2="122" stroke="#0055FF" stroke-opacity="0.2" stroke-width="0.8" stroke-dasharray="2 4"/>
+    <line x1="486" y1="146" x2="558" y2="154" stroke="#00E5FF" stroke-opacity="0.34" stroke-width="1"/>
+    <line x1="558" y1="154" x2="596" y2="122" stroke="#00E5FF" stroke-opacity="0.22" stroke-width="0.85"/>
+    <line x1="486" y1="146" x2="432" y2="192" stroke="#0055FF" stroke-opacity="0.28" stroke-width="0.9"/>
+    <line x1="432" y1="192" x2="474" y2="224" stroke="#00E5FF" stroke-opacity="0.3" stroke-width="0.95"/>
+    <line x1="486" y1="146" x2="474" y2="224" stroke="#0055FF" stroke-opacity="0.22" stroke-width="0.9" stroke-dasharray="2.5 4"/>
+    <line x1="432" y1="192" x2="396" y2="266" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="0.8"/>
+    <line x1="396" y1="266" x2="452" y2="276" stroke="#0055FF" stroke-opacity="0.22" stroke-width="0.85"/>
+    <line x1="452" y1="276" x2="474" y2="224" stroke="#00E5FF" stroke-opacity="0.26" stroke-width="0.9"/>
+    <line x1="474" y1="224" x2="528" y2="262" stroke="#00E5FF" stroke-opacity="0.24" stroke-width="0.9"/>
+    <line x1="528" y1="262" x2="568" y2="218" stroke="#0055FF" stroke-opacity="0.28" stroke-width="0.95"/>
+    <line x1="558" y1="154" x2="568" y2="218" stroke="#00E5FF" stroke-opacity="0.24" stroke-width="0.9" stroke-dasharray="2 4"/>
+    <line x1="568" y1="218" x2="616" y2="184" stroke="#00E5FF" stroke-opacity="0.22" stroke-width="0.85"/>
+    <line x1="558" y1="154" x2="616" y2="184" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="0.8"/>
+    <line x1="528" y1="262" x2="602" y2="250" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="0.8"/>
+    <line x1="568" y1="218" x2="602" y2="250" stroke="#0055FF" stroke-opacity="0.2" stroke-width="0.8"/>
   </g>
 
   <!-- Corrientes de datos -->
@@ -251,80 +250,80 @@
 
   <!-- Estrellas secundarias -->
   <g>
-    <circle cx="352" cy="46" r="2.2" fill="#E2E8F0" class="twkB"/>
-    <circle cx="404" cy="30" r="1.7" fill="#FFFFFF" class="twkD"/>
-    <circle cx="550" cy="56" r="2.0" fill="#00E5FF" class="twkC"/>
-    <circle cx="392" cy="192" r="2.0" fill="#CBD5E1" class="twkA"/>
-    <circle cx="484" cy="108" r="2.6" fill="#FFFFFF" class="twkB"/>
-    <circle cx="556" cy="122" r="1.8" fill="#00E5FF" class="twkD"/>
-    <circle cx="356" cy="266" r="1.7" fill="#CBD5E1" class="twkC"/>
-    <circle cx="412" cy="276" r="2.3" fill="#FFFFFF" class="twkA"/>
-    <circle cx="562" cy="250" r="1.8" fill="#00E5FF" class="twkB"/>
-    <circle cx="576" cy="184" r="1.6" fill="#FFFFFF" class="twkD"/>
+    <circle cx="392" cy="46" r="2.2" fill="#E2E8F0" class="twkB"/>
+    <circle cx="444" cy="30" r="1.7" fill="#FFFFFF" class="twkD"/>
+    <circle cx="590" cy="56" r="2.0" fill="#00E5FF" class="twkC"/>
+    <circle cx="432" cy="192" r="2.0" fill="#CBD5E1" class="twkA"/>
+    <circle cx="524" cy="108" r="2.6" fill="#FFFFFF" class="twkB"/>
+    <circle cx="596" cy="122" r="1.8" fill="#00E5FF" class="twkD"/>
+    <circle cx="396" cy="266" r="1.7" fill="#CBD5E1" class="twkC"/>
+    <circle cx="452" cy="276" r="2.3" fill="#FFFFFF" class="twkA"/>
+    <circle cx="602" cy="250" r="1.8" fill="#00E5FF" class="twkB"/>
+    <circle cx="616" cy="184" r="1.6" fill="#FFFFFF" class="twkD"/>
   </g>
 
   <g fill="#FFFFFF">
-    <use href="#flareSm" xlink:href="#flareSm" transform="translate(490, 44)" class="twkC" fill="#E2E8F0"/>
-    <use href="#flareSm" xlink:href="#flareSm" transform="translate(488, 262)" class="twkA" fill="#00E5FF"/>
+    <use href="#flareSm" xlink:href="#flareSm" transform="translate(530, 44)" class="twkC" fill="#E2E8F0"/>
+    <use href="#flareSm" xlink:href="#flareSm" transform="translate(528, 262)" class="twkA" fill="#00E5FF"/>
   </g>
 
   <!-- Nodos principales -->
-  <circle cx="378" cy="118" r="10" fill="url(#starBloomSoft)" class="twkB"/>
-  <circle cx="378" cy="118" r="2.6" fill="#FFFFFF"/>
+  <circle cx="418" cy="118" r="10" fill="url(#starBloomSoft)" class="twkB"/>
+  <circle cx="418" cy="118" r="2.6" fill="#FFFFFF"/>
 
-  <circle cx="424" cy="68" r="16" fill="url(#starBloomSoft)" class="twkA"/>
-  <use href="#flareMd" xlink:href="#flareMd" transform="translate(424, 68)" fill="#FFFFFF" filter="url(#glowFx)" class="twkA"/>
+  <circle cx="464" cy="68" r="16" fill="url(#starBloomSoft)" class="twkA"/>
+  <use href="#flareMd" xlink:href="#flareMd" transform="translate(464, 68)" fill="#FFFFFF" filter="url(#glowFx)" class="twkA"/>
 
-  <circle cx="446" cy="146" r="24" fill="url(#starBloom)">
+  <circle cx="486" cy="146" r="24" fill="url(#starBloom)">
     <animate attributeName="opacity" values="0.65;1;0.65" dur="3.9s" begin="1.4s" repeatCount="indefinite"/>
   </circle>
-  <use href="#flareLg" xlink:href="#flareLg" transform="translate(446, 146)" fill="#FFFFFF" filter="url(#glowFx)"/>
-  <circle cx="446" cy="146" r="10" stroke="#00E5FF" stroke-opacity="0.45" stroke-width="0.9" fill="none">
+  <use href="#flareLg" xlink:href="#flareLg" transform="translate(486, 146)" fill="#FFFFFF" filter="url(#glowFx)"/>
+  <circle cx="486" cy="146" r="10" stroke="#00E5FF" stroke-opacity="0.45" stroke-width="0.9" fill="none">
     <animate attributeName="r" values="6;22" dur="3.9s" begin="1.6s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.7;0" dur="3.9s" begin="1.6s" repeatCount="indefinite"/>
   </circle>
 
-  <circle cx="518" cy="154" r="15" fill="url(#starBloomSoft)" class="twkC"/>
-  <use href="#flareMd" xlink:href="#flareMd" transform="translate(518, 154)" fill="#00E5FF" filter="url(#glowFx)" class="twkC"/>
+  <circle cx="558" cy="154" r="15" fill="url(#starBloomSoft)" class="twkC"/>
+  <use href="#flareMd" xlink:href="#flareMd" transform="translate(558, 154)" fill="#00E5FF" filter="url(#glowFx)" class="twkC"/>
 
-  <circle cx="434" cy="224" r="16" fill="url(#starBloomSoft)" class="twkD"/>
-  <use href="#flareMd" xlink:href="#flareMd" transform="translate(434, 224)" fill="#FFFFFF" filter="url(#glowFx)" class="twkD"/>
+  <circle cx="474" cy="224" r="16" fill="url(#starBloomSoft)" class="twkD"/>
+  <use href="#flareMd" xlink:href="#flareMd" transform="translate(474, 224)" fill="#FFFFFF" filter="url(#glowFx)" class="twkD"/>
 
-  <circle cx="528" cy="218" r="13" fill="url(#starBloomSoft)" class="twkB"/>
-  <circle cx="528" cy="218" r="2.8" fill="#00E5FF"/>
-  <circle cx="528" cy="218" r="1.2" fill="#FFFFFF"/>
+  <circle cx="568" cy="218" r="13" fill="url(#starBloomSoft)" class="twkB"/>
+  <circle cx="568" cy="218" r="2.8" fill="#00E5FF"/>
+  <circle cx="568" cy="218" r="1.2" fill="#FFFFFF"/>
 
-  <g class="mono" font-size="8.2" font-weight="600" letter-spacing="0.9">
-    <text x="424" y="54" text-anchor="middle" fill="#E2E8F0" fill-opacity="0.78">ETL</text>
-    <text x="366" y="114" text-anchor="end" fill="#94A3B8" fill-opacity="0.82">APIs</text>
-    <text x="446" y="130" text-anchor="middle" fill="#00E5FF" fill-opacity="0.95">SQL</text>
-    <text x="518" y="139" text-anchor="middle" fill="#E2E8F0" fill-opacity="0.76">QUALITY</text>
-    <text x="434" y="242" text-anchor="middle" fill="#E2E8F0" fill-opacity="0.8">RAG</text>
-    <text x="528" y="236" text-anchor="middle" fill="#94A3B8" fill-opacity="0.8">SERVE</text>
+  <g class="mono" font-size="9.5" font-weight="600" letter-spacing="0.9">
+    <text x="464" y="53" text-anchor="middle" fill="#E2E8F0" fill-opacity="0.82">ETL</text>
+    <text x="405" y="114" text-anchor="end" fill="#94A3B8" fill-opacity="0.86">APIs</text>
+    <text x="486" y="128" text-anchor="middle" fill="#00E5FF" fill-opacity="0.98">SQL</text>
+    <text x="558" y="138" text-anchor="middle" fill="#E2E8F0" fill-opacity="0.8">QUALITY</text>
+    <text x="474" y="244" text-anchor="middle" fill="#E2E8F0" fill-opacity="0.84">RAG</text>
+    <text x="568" y="238" text-anchor="middle" fill="#94A3B8" fill-opacity="0.84">SERVE</text>
   </g>
 
   <!-- Salida de flujo en el borde derecho -->
   <g>
-    <circle cx="595" cy="90" r="2" fill="#00E5FF" opacity="0.55" class="twkA"/>
-    <circle cx="595" cy="156" r="2.4" fill="#FFFFFF" opacity="0.75" class="twkB"/>
-    <circle cx="595" cy="218" r="2" fill="#00E5FF" opacity="0.55" class="twkC"/>
+    <circle cx="635" cy="90" r="2" fill="#00E5FF" opacity="0.55" class="twkA"/>
+    <circle cx="635" cy="156" r="2.4" fill="#FFFFFF" opacity="0.75" class="twkB"/>
+    <circle cx="635" cy="218" r="2" fill="#00E5FF" opacity="0.55" class="twkC"/>
   </g>
 
   <!-- Estado superior -->
-  <g transform="translate(20, 34)">
-    <circle cx="4" cy="-3.5" r="4" fill="#00E5FF" fill-opacity="0.22">
-      <animate attributeName="r" values="3;9;3" dur="2.6s" repeatCount="indefinite"/>
+  <g transform="translate(14, 34)">
+    <circle cx="4" cy="-4" r="4.5" fill="#00E5FF" fill-opacity="0.22">
+      <animate attributeName="r" values="3.5;9.5;3.5" dur="2.6s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.65;0;0.65" dur="2.6s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="4" cy="-3.5" r="2.8" fill="#00E5FF"/>
-    <text x="16" y="0" fill="#00E5FF" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.6">
+    <circle cx="4" cy="-4" r="3" fill="#00E5FF"/>
+    <text x="18" y="0" fill="#00E5FF" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.6">
       OPEN TO WORK · LIMA, PE
     </text>
   </g>
 
   <!-- Línea vertical de nodos -->
-  <line x1="24" y1="76" x2="24" y2="214" stroke="url(#spineGrad)" stroke-opacity="0.45" stroke-width="1.3"/>
-  <circle r="2.3" fill="#00E5FF" filter="url(#glowFx)" opacity="0">
+  <line x1="18" y1="74" x2="18" y2="222" stroke="url(#spineGrad)" stroke-opacity="0.6" stroke-width="1.6"/>
+  <circle r="2.6" fill="#00E5FF" filter="url(#glowFx)" opacity="0">
     <animateMotion dur="4.2s" repeatCount="indefinite" calcMode="spline" keyPoints="0;1" keyTimes="0;1" keySplines="0.4 0 0.2 1">
       <mpath href="#spinePath" xlink:href="#spinePath"/>
     </animateMotion>
@@ -332,63 +331,63 @@
   </circle>
 
   <g>
-    <circle cx="24" cy="76" r="7.5" fill="#00E5FF" fill-opacity="0.14">
-      <animate attributeName="opacity" values="0.08;0.35;0.08" dur="4.2s" begin="0s" repeatCount="indefinite"/>
+    <circle cx="18" cy="74" r="8" fill="#00E5FF" fill-opacity="0.16">
+      <animate attributeName="opacity" values="0.08;0.38;0.08" dur="4.2s" begin="0s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="24" cy="76" r="3.4" fill="#0D1117" stroke="#00E5FF" stroke-width="1.6"/>
-    <text x="42" y="79" fill="#00E5FF" class="mono" font-size="9" font-weight="700" letter-spacing="1.5">
+    <circle cx="18" cy="74" r="3.8" fill="#0D1117" stroke="#00E5FF" stroke-width="1.8"/>
+    <text x="36" y="78" fill="#00E5FF" class="mono" font-size="11" font-weight="700" letter-spacing="1.4">
       01 CONSTRUYENDO
     </text>
-    <text x="42" y="102" fill="#FFFFFF" class="mono" font-size="11.8" font-weight="600">
+    <text x="36" y="103" fill="#FFFFFF" class="mono" font-size="14" font-weight="600">
       APIs REST, SQL y sistemas RAG
     </text>
   </g>
 
   <g>
-    <circle cx="24" cy="138" r="7.5" fill="#0055FF" fill-opacity="0.18">
-      <animate attributeName="opacity" values="0.08;0.4;0.08" dur="4.2s" begin="1.4s" repeatCount="indefinite"/>
+    <circle cx="18" cy="142" r="8" fill="#0055FF" fill-opacity="0.2">
+      <animate attributeName="opacity" values="0.08;0.42;0.08" dur="4.2s" begin="1.4s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="24" cy="138" r="3.4" fill="#0D1117" stroke="#0055FF" stroke-width="1.6"/>
-    <text x="42" y="141" fill="#94A3B8" class="mono" font-size="9" font-weight="700" letter-spacing="1.5">
+    <circle cx="18" cy="142" r="3.8" fill="#0D1117" stroke="#0055FF" stroke-width="1.8"/>
+    <text x="36" y="146" fill="#94A3B8" class="mono" font-size="11" font-weight="700" letter-spacing="1.4">
       02 PROFUNDIZANDO
     </text>
-    <text x="42" y="164" fill="#CBD5E1" class="mono" font-size="10.9" font-weight="400">
+    <text x="36" y="170" fill="#CBD5E1" class="mono" font-size="13" font-weight="400">
       &#8627; Fundamentos reales de computación
     </text>
-    <text x="42" y="184" fill="#CBD5E1" class="mono" font-size="10.9" font-weight="400">
+    <text x="36" y="191" fill="#CBD5E1" class="mono" font-size="13" font-weight="400">
       &#8627; Data Engineering y calidad de datos
     </text>
   </g>
 
   <g>
-    <circle cx="24" cy="214" r="9" fill="#00E5FF" fill-opacity="0.18">
+    <circle cx="18" cy="222" r="9.5" fill="#00E5FF" fill-opacity="0.18">
       <animate attributeName="opacity" values="0.1;0.45;0.1" dur="4.2s" begin="2.8s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="24" cy="214" r="3.8" fill="#00E5FF"/>
-    <circle cx="24" cy="214" r="1.5" fill="#FFFFFF"/>
-    <text x="42" y="217" fill="#00E5FF" class="mono" font-size="9" font-weight="700" letter-spacing="1.5">
+    <circle cx="18" cy="222" r="4.2" fill="#00E5FF"/>
+    <circle cx="18" cy="222" r="1.6" fill="#FFFFFF"/>
+    <text x="36" y="226" fill="#00E5FF" class="mono" font-size="11" font-weight="700" letter-spacing="1.4">
       03 NORTE
     </text>
-    <text x="42" y="240" fill="url(#textMetal)" class="mono" font-size="11.6" font-weight="600">
+    <text x="36" y="250" fill="url(#textMetal)" class="mono" font-size="13.8" font-weight="600">
       Construir software con criterio,
     </text>
-    <text x="42" y="259" fill="url(#textMetal)" class="mono" font-size="11.6" font-weight="600">
+    <text x="36" y="270" fill="url(#textMetal)" class="mono" font-size="13.8" font-weight="600">
       propósito y escala.
     </text>
   </g>
 
   <!-- Prompt inferior -->
   <g>
-    <text x="20" y="294" fill="#94A3B8" class="mono" font-size="10.5" font-weight="500">
+    <text x="14" y="300" fill="#94A3B8" class="mono" font-size="12.5" font-weight="500">
       &gt; ~/miguel-cordova7
     </text>
-    <rect x="148" y="284" width="6" height="12" rx="1" fill="#00E5FF" class="blink"/>
+    <rect x="164" y="288" width="7" height="14" rx="1" fill="#00E5FF" class="blink"/>
   </g>
 
   <!-- Línea base animada -->
-  <line x1="20" y1="306" x2="594" y2="306" stroke="url(#footerLine)" stroke-width="1"/>
-  <circle r="1.7" fill="#00E5FF" opacity="0">
-    <animateMotion dur="4.6s" repeatCount="indefinite" path="M20 306 L594 306"/>
+  <line x1="14" y1="312" x2="634" y2="312" stroke="url(#footerLine)" stroke-width="1"/>
+  <circle r="1.8" fill="#00E5FF" opacity="0">
+    <animateMotion dur="4.6s" repeatCount="indefinite" path="M14 312 L634 312"/>
     <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.1;0.9;1" dur="4.6s" repeatCount="indefinite"/>
   </circle>
 </svg>
